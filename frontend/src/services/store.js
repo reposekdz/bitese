@@ -1,4 +1,4 @@
-import create from 'zustand';
+import { create } from 'zustand';
 
 export const useAuthStore = create((set) => ({
   user: null,
@@ -10,7 +10,7 @@ export const useAuthStore = create((set) => ({
   logout: () => set({ user: null, isAuthenticated: false }),
 }));
 
-export const useChatStore = create((set, get) => ({
+export const useChatStore = create((set) => ({
   messages: [],
   activeChat: null,
   contacts: [],
@@ -18,32 +18,73 @@ export const useChatStore = create((set, get) => ({
   messageStatuses: {},
 
   setActiveChat: (chatId) => set({ activeChat: chatId }),
-  addMessage: (message) => set((state) => ({
-    messages: [...state.messages, message],
-  })),
+  addMessage: (message) =>
+    set((state) => ({ messages: [...state.messages, message] })),
   setMessages: (messages) => set({ messages }),
-  updateMessageStatus: (messageId, status) => set((state) => ({
-    messageStatuses: { ...state.messageStatuses, [messageId]: status },
-  })),
-  setTyping: (userId, isTyping) => set((state) => ({
-    typing: isTyping
-      ? { ...state.typing, [userId]: true }
-      : { ...state.typing, [userId]: false },
-  })),
+  updateMessageStatus: (messageId, status) =>
+    set((state) => ({
+      messageStatuses: { ...state.messageStatuses, [messageId]: status },
+    })),
+  setTyping: (userId, isTyping) =>
+    set((state) => ({
+      typing: { ...state.typing, [userId]: isTyping },
+    })),
   setContacts: (contacts) => set({ contacts }),
-  addContact: (contact) => set((state) => ({
-    contacts: [...state.contacts, contact],
-  })),
+  addContact: (contact) =>
+    set((state) => ({ contacts: [...state.contacts, contact] })),
   clearMessages: () => set({ messages: [] }),
 }));
 
 export const useStatusStore = create((set) => ({
   statuses: [],
   myStatus: null,
-
   setStatuses: (statuses) => set({ statuses }),
   setMyStatus: (status) => set({ myStatus: status }),
-  addStatus: (status) => set((state) => ({
-    statuses: [...state.statuses, status],
-  })),
+  addStatus: (status) =>
+    set((state) => ({ statuses: [...state.statuses, status] })),
+}));
+
+// ── Call State ────────────────────────────────────────────────────────────────
+export const useCallStore = create((set) => ({
+  // 'idle' | 'ringing' | 'outgoing' | 'active' | 'ended'
+  callState: 'idle',
+  callType: null,        // 'audio' | 'video'
+  callId: null,
+  caller: null,          // { id, name, avatar }
+  callee: null,          // { id, name, avatar }
+  localStream: null,
+  remoteStream: null,
+  isMuted: false,
+  isCameraOff: false,
+  isSpeakerOn: true,
+  callDuration: 0,
+  callError: null,
+
+  setCallState: (callState) => set({ callState }),
+  setCallType: (callType) => set({ callType }),
+  setCallId: (callId) => set({ callId }),
+  setCaller: (caller) => set({ caller }),
+  setCallee: (callee) => set({ callee }),
+  setLocalStream: (localStream) => set({ localStream }),
+  setRemoteStream: (remoteStream) => set({ remoteStream }),
+  setMuted: (isMuted) => set({ isMuted }),
+  setCameraOff: (isCameraOff) => set({ isCameraOff }),
+  setSpeakerOn: (isSpeakerOn) => set({ isSpeakerOn }),
+  setCallDuration: (callDuration) => set({ callDuration }),
+  setCallError: (callError) => set({ callError }),
+
+  resetCall: () => set({
+    callState: 'idle',
+    callType: null,
+    callId: null,
+    caller: null,
+    callee: null,
+    localStream: null,
+    remoteStream: null,
+    isMuted: false,
+    isCameraOff: false,
+    isSpeakerOn: true,
+    callDuration: 0,
+    callError: null,
+  }),
 }));

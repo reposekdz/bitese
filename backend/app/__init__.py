@@ -64,10 +64,14 @@ def create_app(config_name='development'):
     app.register_blueprint(profile_bp)
     app.register_blueprint(contacts_validation_bp)
     
+    # Security headers on every response
+    from app.middleware.security import add_security_headers
+    app.after_request(add_security_headers)
+
     # Health check endpoint
     @app.route('/api/health', methods=['GET'])
     def health():
-        return jsonify({'status': 'healthy'}), 200
+        return jsonify({'status': 'healthy', 'app': 'Bitese'}), 200
     
     # Error handlers
     @app.errorhandler(404)
@@ -208,24 +212,28 @@ def create_app(config_name='development'):
     
     @socketio.on('call_offer')
     def handle_call_offer(data):
-        """Handle voice/video call offer"""
+        """Handle voice/video call offer — relay full caller metadata"""
         receiver_id = data.get('receiver_id')
         caller_id = data.get('caller_id')
         offer = data.get('offer')
-        
         emit('incoming_call', {
             'caller_id': caller_id,
-            'offer': offer
+            'caller_name': data.get('caller_name', 'Unknown'),
+            'caller_avatar': data.get('caller_avatar'),
+            'call_type': data.get('call_type', 'video'),
+            'call_id': data.get('call_id'),
+            'offer': offer,
         }, room=f"user_{receiver_id}")
     
     @socketio.on('call_answer')
     def handle_call_answer(data):
-        """Handle call answer"""
+        """Handle call answer — relay SDP answer back to caller"""
         caller_id = data.get('caller_id')
         answer = data.get('answer')
-        
         emit('call_answered', {
-            'answer': answer
+            'answer': answer,
+            'callee_id': data.get('callee_id'),
+            'call_id': data.get('call_id'),
         }, room=f"user_{caller_id}")
     
     @socketio.on('ice_candidate')
@@ -297,9 +305,9 @@ def create_app(config_name='development'):
         """Handle call rejection"""
         caller_id = data.get('caller_id')
         call_id = data.get('call_id')
-        
         emit('call_rejected', {
-            'call_id': call_id
+            'call_id': call_id,
+            'reason': data.get('reason', 'declined'),
         }, room=f"user_{caller_id}")
     
     @socketio.on('call_end')

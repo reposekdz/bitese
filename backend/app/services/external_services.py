@@ -25,7 +25,7 @@ class AfricanTalkingService:
             if not phone_number.startswith('+'):
                 phone_number = '+' + phone_number
             
-            message = f"Your RedOrrange verification code is: {code}. Valid for 10 minutes."
+            message = f"Your Bitese verification code is: {code}. Valid for 10 minutes."
             
             headers = {
                 'Accept': 'application/json',
@@ -58,7 +58,7 @@ class QRCodeService:
     def generate_qr_code(user_id: str, user_phone: str) -> str:
         """Generate QR code for adding contacts"""
         try:
-            qr_data = f"redorrange://{user_id}/{user_phone}"
+            qr_data = f"bitese://{user_id}/{user_phone}"
             qr = qrcode.QRCode(
                 version=1,
                 error_correction=qrcode.constants.ERROR_CORRECT_L,

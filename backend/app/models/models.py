@@ -336,11 +336,16 @@ class Call(db.Model):
         return {
             'id': self.id,
             'caller_id': self.caller_id,
+            'caller_name': self.caller.full_name if self.caller else None,
+            'caller_avatar': self.caller.avatar_url if self.caller else None,
             'receiver_id': self.receiver_id,
+            'receiver_name': self.receiver.full_name if self.receiver else None,
+            'receiver_avatar': self.receiver.avatar_url if self.receiver else None,
             'call_type': self.call_type,
             'status': self.status,
             'duration': self.duration,
             'started_at': self.started_at.isoformat(),
+            'created_at': self.started_at.isoformat(),
             'ended_at': self.ended_at.isoformat() if self.ended_at else None
         }
 

@@ -10,7 +10,7 @@ import LocationShare from './LocationShare';
 import MessageActions from './MessageActions';
 import ForwardModal from './ForwardModal';
 
-function ChatWindow({ socket }) {
+function ChatWindow({ socket, onStartCall, onContactInfoClick, onBack }) {
   const { user } = useAuthStore();
   const { messages, activeChat, setMessages, addMessage, typing } = useChatStore();
   const [messageText, setMessageText] = useState('');
@@ -142,13 +142,31 @@ function ChatWindow({ socket }) {
           </div>
         </div>
         <div className="flex items-center gap-2">
-          <button className="p-2 hover:bg-gray-100 rounded-full">
+          <button
+            title="Voice call"
+            onClick={() => onStartCall && onStartCall(
+              { id: activeChat, full_name: contact.contact_name, avatar_url: contact.avatar_url },
+              'audio'
+            )}
+            className="p-2 hover:bg-gray-100 rounded-full transition-colors"
+          >
             <FiPhone size={20} className="text-gray-600" />
           </button>
-          <button className="p-2 hover:bg-gray-100 rounded-full">
+          <button
+            title="Video call"
+            onClick={() => onStartCall && onStartCall(
+              { id: activeChat, full_name: contact.contact_name, avatar_url: contact.avatar_url },
+              'video'
+            )}
+            className="p-2 hover:bg-gray-100 rounded-full transition-colors"
+          >
             <FiVideo size={20} className="text-gray-600" />
           </button>
-          <button className="p-2 hover:bg-gray-100 rounded-full">
+          <button
+            title="Contact info"
+            onClick={onContactInfoClick}
+            className="p-2 hover:bg-gray-100 rounded-full transition-colors"
+          >
             <FiMoreVertical size={20} className="text-gray-600" />
           </button>
         </div>
@@ -217,11 +235,18 @@ function ChatWindow({ socket }) {
 
                 {message.content && <p className="break-words">{message.content}</p>}
                 
-                <div className="flex items-center justify-between mt-1">
-                  <p className="text-xs opacity-70">
+                <div className="flex items-center justify-end gap-1 mt-1">
+                  <p className="text-xs opacity-60">
                     {formatDistanceToNow(new Date(message.created_at), { addSuffix: true })}
-                    {message.is_edited && ' (edited)'}
+                    {message.is_edited && ' ✎'}
                   </p>
+                  {message.sender_id === user.id && (
+                    <span className={`text-xs leading-none ${
+                      message.status === 'read' ? 'text-blue-300' : 'opacity-60'
+                    }`} title={message.status}>
+                      {message.status === 'read' ? '✓✓' : message.status === 'delivered' ? '✓✓' : '✓'}
+                    </span>
+                  )}
                 </div>
 
                 {/* Reactions */}

@@ -487,7 +487,7 @@ def initiate_call():
         db.session.add(call)
         db.session.commit()
         
-        return jsonify(call.to_dict()), 201
+        return jsonify({'call': call.to_dict(), 'call_id': call.id}), 201
     
     except Exception as e:
         db.session.rollback()

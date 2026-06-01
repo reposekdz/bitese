@@ -8,7 +8,7 @@ import { formatDistanceToNow } from 'date-fns';
 import AddContactModal from './AddContactModal';
 import QRScannerModal from './QRScannerModal';
 
-function ChatsTab({ socket }) {
+function ChatsTab({ socket, onChatSelect, onNewChat }) {
   const { contacts, setContacts, setActiveChat } = useChatStore();
   const [searchQuery, setSearchQuery] = useState('');
   const [showMenu, setShowMenu] = useState(false);
@@ -56,7 +56,9 @@ function ChatsTab({ socket }) {
   const handleChatClick = (contact) => {
     if (contact.contact_user_id) {
       setActiveChat(contact.contact_user_id);
-      navigate('/chat');
+      if (onChatSelect) {
+        onChatSelect(contact.contact_user_id);
+      }
     }
   };
 

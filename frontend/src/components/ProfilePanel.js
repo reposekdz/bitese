@@ -118,7 +118,7 @@ function ProfilePanel({ onClose }) {
           </div>
 
           <div className="p-4 border-b">
-            <p className="text-sm text-gray-500 mb-2">This is not your username or PIN. This name will be visible to your RedOrrange contacts.</p>
+            <p className="text-sm text-gray-500 mb-2">This is not your username or PIN. This name will be visible to your Bitese contacts.</p>
           </div>
 
           <div className="p-4 border-b">
@@ -133,7 +133,7 @@ function ProfilePanel({ onClose }) {
                 maxLength={139}
               />
             ) : (
-              <p className="text-lg">{user?.bio || 'Hey there! I am using RedOrrange.'}</p>
+              <p className="text-lg">{user?.bio || 'Hey there! I am using Bitese.'}</p>
             )}
           </div>
 
@@ -232,7 +232,7 @@ function ProfilePanel({ onClose }) {
 
         {/* Footer */}
         <div className="p-4 text-center text-sm text-gray-500">
-          <p>RedOrrange v1.0.0</p>
+          <p>Bitese v1.0.0</p>
           <p className="mt-2">End-to-end encrypted</p>
         </div>
       </div>

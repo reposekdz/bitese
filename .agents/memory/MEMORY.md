@@ -1,0 +1,3 @@
+- [Bitese WebRTC Calls](bitese-webrtc-calls.md) — full signaling in backend __init__.py, frontend hook useWebRTC.js; STUN+TURN configured
+- [Bitese Branding](bitese-branding.md) — app is "Bitese"; WhatsApp icon SVG used in login/signup; no "RO" or "RedOrrange" anywhere
+- [Socket URL](bitese-socket.md) — frontend socket.js connects to http://localhost:8000 (backend port); CRA proxy on port 5000 handles HTTP only

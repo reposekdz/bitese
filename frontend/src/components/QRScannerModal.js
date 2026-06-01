@@ -130,7 +130,7 @@ function QRScannerModal({ onClose, onSuccess }) {
         const url = window.URL.createObjectURL(blob);
         const link = document.createElement('a');
         link.href = url;
-        link.download = `redorrange-qr-${user.full_name}.png`;
+        link.download = `bitese-qr-${user.full_name}.png`;
         link.click();
         window.URL.revokeObjectURL(url);
         toast.success('QR code downloaded');
@@ -148,8 +148,8 @@ function QRScannerModal({ onClose, onSuccess }) {
         const file = new File([blob], 'qr-code.png', { type: 'image/png' });
         
         await navigator.share({
-          title: 'My RedOrrange QR Code',
-          text: `Scan this to add ${user.full_name} on RedOrrange!`,
+          title: 'My Bitese QR Code',
+          text: `Scan this to add ${user.full_name} on Bitese!`,
           files: [file]
         });
       } catch (error) {
