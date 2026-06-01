@@ -1,0 +1,32 @@
+=== Starting RedOrrange ===
+[1/3] Installing backend dependencies...
+[2/3] Installing frontend dependencies...
+[3/3] Starting backend on :8000...
+Traceback (most recent call last):
+  File "/home/runner/workspace/backend/run.py", line 3, in <module>
+    app, socketio = create_app()
+                    ^^^^^^^^^^^^
+  File "/home/runner/workspace/backend/app/__init__.py", line 42, in create_app
+    from app.routes.communities import communities_bp
+  File "/home/runner/workspace/backend/app/routes/communities.py", line 4, in <module>
+    from app.models.community_models import Community, CommunityAnnouncement, CommunityGroup, Group
+  File "/home/runner/workspace/backend/app/models/community_models.py", line 7, in <module>
+    class Community(db.Model):
+                    ^^
+NameError: name 'db' is not defined
+     Starting frontend on :5000...
+
+> redorrange-frontend@1.0.0 start
+> react-scripts start
+
+[1G[0KCannot find module 'ajv/dist/compile/codegen'
+Require stack:
+- /home/runner/workspace/frontend/node_modules/ajv-keywords/dist/definitions/typeof.js
+- /home/runner/workspace/frontend/node_modules/ajv-keywords/dist/keywords/typeof.js
+- /home/runner/workspace/frontend/node_modules/ajv-keywords/dist/keywords/index.js
+- /home/runner/workspace/frontend/node_modules/ajv-keywords/dist/index.js
+- /home/runner/workspace/frontend/node_modules/schema-utils/dist/validate.js
+- /home/runner/workspace/frontend/node_modules/schema-utils/dist/index.js
+- /home/runner/workspace/frontend/node_modules/webpack-dev-server/lib/Server.js
+- /home/runner/workspace/frontend/node_modules/react-scripts/scripts/start.js
+[1G[0K⠙[1G[0K

@@ -1,0 +1,117 @@
+=== Starting RedOrrange ===
+[1/3] Installing backend dependencies...
+[2/3] Installing frontend dependencies...
+[3/3] Starting backend on :8000...
+Traceback (most recent call last):
+  File "/home/runner/workspace/backend/run.py", line 3, in <module>
+    app, socketio = create_app()
+                    ^^^^^^^^^^^^
+  File "/home/runner/workspace/backend/app/__init__.py", line 42, in create_app
+    from app.routes.communities import communities_bp
+  File "/home/runner/workspace/backend/app/routes/communities.py", line 4, in <module>
+    from app.models.community_models import Community, CommunityAnnouncement, CommunityGroup, Group
+ImportError: cannot import name 'Group' from 'app.models.community_models' (/home/runner/workspace/backend/app/models/community_models.py)
+     Starting frontend on :5000...
+
+> redorrange-frontend@1.0.0 start
+> react-scripts start
+
+[1G[0K(node:1484) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1484) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[31mProxy error:[39m Could not proxy request [36m/favicon.ico[39m from [36mlocalhost:5000[39m to [36mhttp://localhost:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/favicon.ico[39m from [36mlocalhost:5000[39m to [36mhttp://localhost:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+

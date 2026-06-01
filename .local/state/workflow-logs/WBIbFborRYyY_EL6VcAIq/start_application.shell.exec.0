@@ -1,0 +1,928 @@
+=== Starting RedOrrange ===
+[1/3] Installing backend dependencies...
+[2/3] Installing frontend dependencies...
+[3/3] Starting backend on :8000...
+Traceback (most recent call last):
+  File "/home/runner/workspace/backend/run.py", line 3, in <module>
+    app, socketio = create_app()
+                    ^^^^^^^^^^^^
+  File "/home/runner/workspace/backend/app/__init__.py", line 42, in create_app
+    from app.routes.communities import communities_bp
+  File "/home/runner/workspace/backend/app/routes/communities.py", line 4, in <module>
+    from app.models.community_models import Community, CommunityAnnouncement, CommunityGroup, Group
+ImportError: cannot import name 'Group' from 'app.models.community_models' (/home/runner/workspace/backend/app/models/community_models.py)
+     Starting frontend on :5000...
+
+> redorrange-frontend@1.0.0 start
+> react-scripts start
+
+[1G[0K(node:1126) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1126) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Attempted import error: 'FiQrCode' is not exported from 'react-icons/fi' (imported as 'FiQrCode').
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 5:27:[22m   'FiLoader' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:3:[22m    'FiClock' is defined but never used                                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:51:[22m   'FiMail' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:3:[22m    'FiArrowLeft' is defined but never used                                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:90:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/AddContactModal.js[39m[22m [1m[32m863:10-18[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/AddContactModal.js[39m[22m [1m[32m1523:47-55[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/AddContactModal.js[39m[22m [1m[32m1556:50-58[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m146:40-48[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m362:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ContactInfo.js[39m[22m [1m[32m547:42-49[39m[22m
+[1mexport 'FiBlock' (imported as 'FiBlock') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ProfilePanel.js[39m[22m [1m[32m318:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m7 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Attempted import error: 'FiQrCode' is not exported from 'react-icons/fi' (imported as 'FiQrCode').
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 5:27:[22m   'FiLoader' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:3:[22m    'FiClock' is defined but never used                                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:51:[22m   'FiMail' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:3:[22m    'FiArrowLeft' is defined but never used                                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:90:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/AddContactModal.js[39m[22m [1m[32m863:10-18[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/AddContactModal.js[39m[22m [1m[32m1523:47-55[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/AddContactModal.js[39m[22m [1m[32m1556:50-58[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m146:40-48[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m362:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ContactInfo.js[39m[22m [1m[32m547:42-49[39m[22m
+[1mexport 'FiBlock' (imported as 'FiBlock') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ProfilePanel.js[39m[22m [1m[32m318:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+webpack compiled with [1m[31m7 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Attempted import error: 'FiQrCode' is not exported from 'react-icons/fi' (imported as 'FiQrCode').
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:20:[22m   'FiGrid' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:90:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m146:40-48[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m362:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ContactInfo.js[39m[22m [1m[32m547:42-49[39m[22m
+[1mexport 'FiBlock' (imported as 'FiBlock') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ProfilePanel.js[39m[22m [1m[32m318:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 495:41:[22m  'FiQrCode' is not defined  [31m[4mno-undef[24m[39m
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m5 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Attempted import error: 'FiQrCode' is not exported from 'react-icons/fi' (imported as 'FiQrCode').
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:20:[22m   'FiGrid' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:90:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m146:40-48[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m362:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ProfilePanel.js[39m[22m [1m[32m318:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 495:41:[22m  'FiQrCode' is not defined  [31m[4mno-undef[24m[39m
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m4 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Attempted import error: 'FiQrCode' is not exported from 'react-icons/fi' (imported as 'FiQrCode').
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:20:[22m   'FiGrid' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:90:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m146:40-48[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatsTab.js[39m[22m [1m[32m362:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ProfilePanel.js[39m[22m [1m[32m318:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 495:41:[22m  'FiQrCode' is not defined  [31m[4mno-undef[24m[39m
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m4 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Attempted import error: 'FiQrCode' is not exported from 'react-icons/fi' (imported as 'FiQrCode').
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:20:[22m   'FiGrid' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:65:[22m  'FiGrid' is defined but never used                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:90:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ProfilePanel.js[39m[22m [1m[32m318:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 495:41:[22m  'FiQrCode' is not defined  [31m[4mno-undef[24m[39m
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m2 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Attempted import error: 'FiQrCode' is not exported from 'react-icons/fi' (imported as 'FiQrCode').
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:20:[22m   'FiGrid' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:65:[22m  'FiGrid' is defined but never used                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:90:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ProfilePanel.js[39m[22m [1m[32m318:42-50[39m[22m
+[1mexport 'FiQrCode' (imported as 'FiQrCode') was [1m[31mnot found[39m[22m[1m in 'react-icons/fi' (possible exports: [1m[32mFiActivity, FiAirplay, FiAlertCircle, FiAlertOctagon, FiAlertTriangle, FiAlignCenter, FiAlignJustify, FiAlignLeft, FiAlignRight, FiAnchor, FiAperture, FiArchive, FiArrowDown, FiArrowDownCircle, FiArrowDownLeft, FiArrowDownRight, FiArrowLeft, FiArrowLeftCircle, FiArrowRight, FiArrowRightCircle, FiArrowUp, FiArrowUpCircle, FiArrowUpLeft, FiArrowUpRight, FiAtSign, FiAward, FiBarChart, FiBarChart2, FiBattery, FiBatteryCharging, FiBell, FiBellOff, FiBluetooth, FiBold, FiBook, FiBookOpen, FiBookmark, FiBox, FiBriefcase, FiCalendar, FiCamera, FiCameraOff, FiCast, FiCheck, FiCheckCircle, FiCheckSquare, FiChevronDown, FiChevronLeft, FiChevronRight, FiChevronUp, FiChevronsDown, FiChevronsLeft, FiChevronsRight, FiChevronsUp, FiChrome, FiCircle, FiClipboard, FiClock, FiCloud, FiCloudDrizzle, FiCloudLightning, FiCloudOff, FiCloudRain, FiCloudSnow, FiCode, FiCodepen, FiCodesandbox, FiCoffee, FiColumns, FiCommand, FiCompass, FiCopy, FiCornerDownLeft, FiCornerDownRight, FiCornerLeftDown, FiCornerLeftUp, FiCornerRightDown, FiCornerRightUp, FiCornerUpLeft, FiCornerUpRight, FiCpu, FiCreditCard, FiCrop, FiCrosshair, FiDatabase, FiDelete, FiDisc, FiDivide, FiDivideCircle, FiDivideSquare, FiDollarSign, FiDownload, FiDownloadCloud, FiDribbble, FiDroplet, FiEdit, FiEdit2, FiEdit3, FiExternalLink, FiEye, FiEyeOff, FiFacebook, FiFastForward, FiFeather, FiFigma, FiFile, FiFileMinus, FiFilePlus, FiFileText, FiFilm, FiFilter, FiFlag, FiFolder, FiFolderMinus, FiFolderPlus, FiFramer, FiFrown, FiGift, FiGitBranch, FiGitCommit, FiGitMerge, FiGitPullRequest, FiGithub, FiGitlab, FiGlobe, FiGrid, FiHardDrive, FiHash, FiHeadphones, FiHeart, FiHelpCircle, FiHexagon, FiHome, FiImage, FiInbox, FiInfo, FiInstagram, FiItalic, FiKey, FiLayers, FiLayout, FiLifeBuoy, FiLink, FiLink2, FiLinkedin, FiList, FiLoader, FiLock, FiLogIn, FiLogOut, FiMail, FiMap, FiMapPin, FiMaximize, FiMaximize2, FiMeh, FiMenu, FiMessageCircle, FiMessageSquare, FiMic, FiMicOff, FiMinimize, FiMinimize2, FiMinus, FiMinusCircle, FiMinusSquare, FiMonitor, FiMoon, FiMoreHorizontal, FiMoreVertical, FiMousePointer, FiMove, FiMusic, FiNavigation, FiNavigation2, FiOctagon, FiPackage, FiPaperclip, FiPause, FiPauseCircle, FiPenTool, FiPercent, FiPhone, FiPhoneCall, FiPhoneForwarded, FiPhoneIncoming, FiPhoneMissed, FiPhoneOff, FiPhoneOutgoing, FiPieChart, FiPlay, FiPlayCircle, FiPlus, FiPlusCircle, FiPlusSquare, FiPocket, FiPower, FiPrinter, FiRadio, FiRefreshCcw, FiRefreshCw, FiRepeat, FiRewind, FiRotateCcw, FiRotateCw, FiRss, FiSave, FiScissors, FiSearch, FiSend, FiServer, FiSettings, FiShare, FiShare2, FiShield, FiShieldOff, FiShoppingBag, FiShoppingCart, FiShuffle, FiSidebar, FiSkipBack, FiSkipForward, FiSlack, FiSlash, FiSliders, FiSmartphone, FiSmile, FiSpeaker, FiSquare, FiStar, FiStopCircle, FiSun, FiSunrise, FiSunset, FiTable, FiTablet, FiTag, FiTarget, FiTerminal, FiThermometer, FiThumbsDown, FiThumbsUp, FiToggleLeft, FiToggleRight, FiTool, FiTrash, FiTrash2, FiTrello, FiTrendingDown, FiTrendingUp, FiTriangle, FiTruck, FiTv, FiTwitch, FiTwitter, FiType, FiUmbrella, FiUnderline, FiUnlock, FiUpload, FiUploadCloud, FiUser, FiUserCheck, FiUserMinus, FiUserPlus, FiUserX, FiUsers, FiVideo, FiVideoOff, FiVoicemail, FiVolume, FiVolume1, FiVolume2, FiVolumeX, FiWatch, FiWifi, FiWifiOff, FiWind, FiX, FiXCircle, FiXOctagon, FiXSquare, FiYoutube, FiZap, FiZapOff, FiZoomIn, FiZoomOut[39m[22m[1m)[39m[22m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 495:41:[22m  'FiQrCode' is not defined  [31m[4mno-undef[24m[39m
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m2 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/AddContactModal.js
+  [1mLine 495:41:[22m  'FiQrCode' is not defined  [31m[4mno-undef[24m[39m
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:20:[22m   'FiGrid' is defined but never used                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:65:[22m  'FiGrid' is defined but never used                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:72:[22m  'FiGrid' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 495:41:[22m  'FiQrCode' is not defined  [31m[4mno-undef[24m[39m
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/AddContactModal.js
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:65:[22m  'FiGrid' is defined but never used                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:72:[22m  'FiGrid' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 784:22:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/AddContactModal.js
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:65:[22m  'FiGrid' is defined but never used                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:72:[22m  'FiGrid' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/AddContactModal.js
+  [1mLine 796:24:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:65:[22m  'FiGrid' is defined but never used                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 2:83:[22m  'FiSlash' is defined but never used                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:72:[22m  'FiGrid' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 258:14:[22m  'FiBlock' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:65:[22m  'FiGrid' is defined but never used                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:72:[22m  'FiGrid' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/ChatsTab.js
+  [1mLine 101:12:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+  [1mLine 215:16:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 187:14:[22m  'FiQrCode' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 14:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/AddContactModal.js
+  [1mLine 7:28:[22m   'FiCamera' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 363:6:[22m  React Hook useEffect has missing dependencies: 'fullPhone' and 'validatePhone'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ContactInfo.js
+  [1mLine 17:6:[22m  React Hook useEffect has a missing dependency: 'loadContactData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/LocationShare.js
+  [1mLine 1:27:[22m  'useEffect' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ProfilePanel.js
+  [1mLine 2:25:[22m  'FiUser' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:33:[22m  'FiInfo' is defined but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:41:[22m  'FiKey' is defined but never used         [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:48:[22m  'FiHelpCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2:88:[22m  'FiArchive' is defined but never used     [33m[4mno-unused-vars[24m[39m
+
+src/pages/ChatPage.js
+  [1mLine 38:6:[22m  React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 44:6:[22m  React Hook useEffect has a missing dependency: 'loadActiveChatData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/SettingsPage.js
+  [1mLine 2:39:[22m  'FiImage' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m

@@ -1,0 +1,1309 @@
+=== Starting RedOrrange ===
+[1/3] Installing backend dependencies...
+[2/3] Installing frontend dependencies...
+[3/3] Starting backend on :8000...
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.24.0.2:8000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+127.0.0.1 - - [01/Jun/2026 12:04:18] "GET /api/health HTTP/1.1" 200 -
+    Backend ready!
+     Starting frontend on :5000...
+
+> redorrange-frontend@1.0.0 start
+> react-scripts start
+
+[1G[0K(node:2626) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2626) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+127.0.0.1 - - [01/Jun/2026 12:04:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [01/Jun/2026 12:04:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Module not found: Error: Can't resolve './CallsTab' in '/home/runner/workspace/frontend/src/components'
+[1m[31mERROR[39m[22m in [1m./src/components/MainNavigation.js[39m[22m [1m[32m10:0-34[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './CallsTab' in '/home/runner/workspace/frontend/src/components'[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+Module not found: Error: Can't resolve './CallsTab' in '/home/runner/workspace/frontend/src/components'
+[1m[31mERROR[39m[22m in [1m./src/components/MainNavigation.js[39m[22m [1m[32m10:0-34[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './CallsTab' in '/home/runner/workspace/frontend/src/components'[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+ * Detected change in '/home/runner/workspace/backend/app/models/models.py', reloading
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+ * Detected change in '/home/runner/workspace/backend/app/__init__.py', reloading
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 4:21:[22m  'FiCircle' is defined but never used   [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:8:[22m  'StatusTab' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/StatusTab.js
+  [1mLine 2:28:[22m  'FiEdit2' is defined but never used           [33m[4mno-unused-vars[24m[39m
+  [1mLine 18:9:[22m  'fileRef' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 10:8:[22m  'StatusTab' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/StatusTab.js
+  [1mLine 2:28:[22m  'FiEdit2' is defined but never used           [33m[4mno-unused-vars[24m[39m
+  [1mLine 18:9:[22m  'fileRef' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/StatusTab.js
+  [1mLine 2:28:[22m  'FiEdit2' is defined but never used           [33m[4mno-unused-vars[24m[39m
+  [1mLine 18:9:[22m  'fileRef' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/StatusTab.js
+  [1mLine 2:28:[22m  'FiEdit2' is defined but never used           [33m[4mno-unused-vars[24m[39m
+  [1mLine 18:9:[22m  'fileRef' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/StatusTab.js
+  [1mLine 65:27:[22m  React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render  [31m[4mreact-hooks/rules-of-hooks[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+ * Detected change in '/home/runner/workspace/backend/app/routes/contacts.py', reloading
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+ * Detected change in '/home/runner/workspace/backend/app/models/models.py', reloading
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+ * Detected change in '/home/runner/workspace/backend/app/routes/messages.py', reloading
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 4:27:[22m   'FiPaperclip' is defined but never used                                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 21:10:[22m  'editingMessage' is assigned a value but never used                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 30:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory' and 'loadContactInfo'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 105:9:[22m  'addReaction' is assigned a value but never used                                                                                            [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 9:38:[22m    'FiZoomIn' is defined but never used                                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 9:38:[22m    'FiZoomIn' is defined but never used                                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 9:38:[22m    'FiZoomIn' is defined but never used                                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 9:38:[22m    'FiZoomIn' is defined but never used                                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+SyntaxError: /home/runner/workspace/frontend/src/components/ChatWindow.js: Identifier 'FiLock' has already been declared. (1059:9)
+[0m [90m 1057 |[39m   [36mreturn[39m [33m<[39m[33mFiPhone[39m {[33m...[39mprops} [33m/[39m[33m>[39m[33m;[39m
+ [90m 1058 |[39m }
+[31m[1m>[22m[39m[90m 1059 |[39m [36mfunction[39m [33mFiLock[39m(props) {
+ [90m      |[39m          [31m[1m^[22m[39m
+ [90m 1060 |[39m   [36mreturn[39m [33m<[39m[33mFiCheck[39m {[33m...[39mprops} [33m/[39m[33m>[39m[33m;[39m
+ [90m 1061 |[39m }
+ [90m 1062 |[39m[0m
+    at parser.next (<anonymous>)
+    at normalizeFile.next (<anonymous>)
+    at run.next (<anonymous>)
+    at transform.next (<anonymous>)
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+[1m[31mERROR[39m[22m in [1m./src/components/ChatWindow.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/frontend/src/components/ChatWindow.js: Identifier 'FiLock' has already been declared. (1059:9)
+
+[0m [90m 1057 |[39m   [36mreturn[39m [33m<[39m[33mFiPhone[39m {[33m...[39mprops} [33m/[39m[33m>[39m[33m;[39m
+ [90m 1058 |[39m }
+[31m[1m>[22m[39m[90m 1059 |[39m [36mfunction[39m [33mFiLock[39m(props) {
+ [90m      |[39m          [31m[1m^[22m[39m
+ [90m 1060 |[39m   [36mreturn[39m [33m<[39m[33mFiCheck[39m {[33m...[39mprops} [33m/[39m[33m>[39m[33m;[39m
+ [90m 1061 |[39m }
+ [90m 1062 |[39m[0m
+    at constructor (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:365:19)
+    at FlowParserMixin.raise (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:6616:19)
+    at FlowScopeHandler.checkRedeclarationInScope (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:1619:19)
+    at FlowScopeHandler.declareName (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:1585:12)
+    at FlowScopeHandler.declareName (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:1686:11)
+    at FlowParserMixin.registerFunctionStatementId (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:13483:16)
+    at FlowParserMixin.parseFunction (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:13467:12)
+    at FlowParserMixin.parseFunctionStatement (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:13142:17)
+    at FlowParserMixin.parseStatementContent (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:12808:21)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:12784:17)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:2930:24)
+    at FlowParserMixin.parseModuleItem (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:12761:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:13333:36)
+    at FlowParserMixin.parseBlockBody (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:13326:10)
+    at FlowParserMixin.parseProgram (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:12639:10)
+    at FlowParserMixin.parseTopLevel (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:12629:25)
+    at FlowParserMixin.parseTopLevel (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:3697:28)
+    at FlowParserMixin.parse (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:14505:25)
+    at parse (/home/runner/workspace/frontend/node_modules/@babel/parser/lib/index.js:14539:38)
+    at parser (/home/runner/workspace/frontend/node_modules/@babel/core/lib/parser/index.js:41:34)
+    at parser.next (<anonymous>)
+    at normalizeFile (/home/runner/workspace/frontend/node_modules/@babel/core/lib/transformation/normalize-file.js:51:37)
+    at normalizeFile.next (<anonymous>)
+    at run (/home/runner/workspace/frontend/node_modules/@babel/core/lib/transformation/index.js:22:50)
+    at run.next (<anonymous>)
+    at transform (/home/runner/workspace/frontend/node_modules/@babel/core/lib/transform.js:22:33)
+    at transform.next (<anonymous>)
+    at step (/home/runner/workspace/frontend/node_modules/gensync/index.js:261:32)
+    at /home/runner/workspace/frontend/node_modules/gensync/index.js:273:13
+    at async.call.result.err.err (/home/runner/workspace/frontend/node_modules/gensync/index.js:223:11)
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 1059:9:[22m  Parsing error: Identifier 'FiLock' has already been declared. (1059:9)
+
+webpack compiled with [1m[31m2 errors[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 711:14:[22m  'FiMessageCircle' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 9:38:[22m    'FiMessageSquare' is defined but never used                                                                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 711:14:[22m  'FiMessageCircle' is not defined  [31m[4mreact/jsx-no-undef[24m[39m
+
+Search for the [4m[31mkeywords[39m[24m to learn more about each error.
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 2:28:[22m  'FiMoreVertical' is defined but never used                                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 23:6:[22m  React Hook useEffect has missing dependencies: 'loadContacts' and 'loadLastMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 3:3:[22m   'FiMessageCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:49:[22m  'FiArchive' is defined but never used        [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 3:3:[22m   'FiMessageCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:49:[22m  'FiArchive' is defined but never used        [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+ * Detected change in '/home/runner/workspace/backend/app/__init__.py', reloading
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+ * Detected change in '/home/runner/workspace/backend/app/__init__.py', reloading
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 924-628-799
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 3:3:[22m   'FiMessageCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:49:[22m  'FiArchive' is defined but never used        [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 3:3:[22m   'FiMessageCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:49:[22m  'FiArchive' is defined but never used        [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 3:3:[22m   'FiMessageCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:49:[22m  'FiArchive' is defined but never used        [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/App.js
+  [1mLine 15:11:[22m  'user' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/ChatWindow.js
+  [1mLine 374:58:[22m  'updateMessage' is assigned a value but never used                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:10:[22m  'unreadCount' is assigned a value but never used                                                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 395:23:[22m  'setUnreadCount' is assigned a value but never used                                                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 415:6:[22m   React Hook useEffect has missing dependencies: 'loadChatHistory', 'loadContactInfo', and 'setMessages'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 483:6:[22m   React Hook useEffect has missing dependencies: 'addMessage', 'loadChatHistory', and 'setMessages'. Either include them or remove the dependency array       [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 576:6:[22m   React Hook useCallback has missing dependencies: 'addMessage' and 'setMessages'. Either include them or remove the dependency array                         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/components/ChatsTab.js
+  [1mLine 1:38:[22m   'useCallback' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1:51:[22m   'useRef' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 28:6:[22m   React Hook useEffect has a missing dependency: 'loadContacts'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 67:11:[22m  'unread' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+
+src/components/MainNavigation.js
+  [1mLine 3:3:[22m   'FiMessageCircle' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:49:[22m  'FiArchive' is defined but never used        [33m[4mno-unused-vars[24m[39m
+
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 135:44:[22m  React Hook useEffect has a missing dependency: 'checkAdminStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array      [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...

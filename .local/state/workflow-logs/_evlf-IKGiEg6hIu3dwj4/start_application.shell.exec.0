@@ -1,0 +1,209 @@
+=== Starting RedOrrange ===
+[1/3] Installing backend dependencies...
+[2/3] Installing frontend dependencies...
+[3/3] Starting backend on :8000...
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.24.0.2:8000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Debugger is active!
+ * Debugger PIN: 266-458-300
+127.0.0.1 - - [01/Jun/2026 12:27:04] "GET /api/health HTTP/1.1" 200 -
+    Backend ready!
+     Starting frontend on :5000...
+
+> redorrange-frontend@1.0.0 start
+> react-scripts start
+
+[1G[0K(node:3989) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3989) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mredorrange-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+127.0.0.1 - - [01/Jun/2026 12:27:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [01/Jun/2026 12:27:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 141:10:[22m  'noAdmin' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:9:[22m   'claimAdmin' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 141:10:[22m  'noAdmin' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:9:[22m   'claimAdmin' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/pages/AdminPage.js
+  [1mLine 5:18:[22m    'AnimatePresence' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:18:[22m    'FiAlertTriangle' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 9:48:[22m    'FiSettings' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:16:[22m   'FiX' is defined but never used                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:3:[22m    'FiUser' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:11:[22m   'FiMail' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:19:[22m   'FiCalendar' is defined but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:31:[22m   'FiCheck' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 14:18:[22m   'formatDistanceToNow' is defined but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/pages/AdminPage.js
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/pages/AdminPage.js
+  [1mLine 38:10:[22m   'showMenu' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 38:20:[22m   'setShowMenu' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 130:10:[22m  'loading' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 137:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 139:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/pages/AdminPage.js
+  [1mLine 129:10:[22m  '_loading' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 136:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/pages/AdminPage.js
+  [1mLine 129:10:[22m  '_loading' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 136:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/pages/AdminPage.js
+  [1mLine 129:10:[22m  '_loading' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 136:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/pages/AdminPage.js
+  [1mLine 129:10:[22m  '_loading' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 136:69:[22m  React Hook useEffect has a missing dependency: 'loadUsers'. Either include it or remove the dependency array     [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 137:71:[22m  React Hook useEffect has a missing dependency: 'loadGroups'. Either include it or remove the dependency array    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 138:75:[22m  React Hook useEffect has a missing dependency: 'loadMessages'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
