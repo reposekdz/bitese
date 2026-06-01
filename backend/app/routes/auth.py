@@ -4,35 +4,58 @@ from app.models.models import db, User, VerificationCode
 from app.services.app_services import AuthService
 from werkzeug.security import generate_password_hash
 import secrets
+import logging
 import os
 
+logger = logging.getLogger(__name__)
 auth_bp = Blueprint('auth', __name__, url_prefix='/api/auth')
+
+
+def _validate_phone(phone_number):
+    import phonenumbers
+    try:
+        number = phonenumbers.parse(phone_number, None)
+        return phonenumbers.is_valid_number(number)
+    except Exception:
+        return False
+
 
 @auth_bp.route('/send-verification-sms', methods=['POST'])
 def send_verification_sms():
-    """Send verification SMS to phone number"""
     try:
         data = request.json
         phone_number = data.get('phone_number')
-        
-        if not phone_number:
-            return jsonify({'error': 'Phone number is required'}), 400
-        
-        # Check if user already exists
+        if not phone_number or not _validate_phone(phone_number):
+            return jsonify({'error': 'A valid phone number is required'}), 400
+
         existing_user = User.query.filter_by(phone_number=phone_number).first()
         if existing_user:
             return jsonify({'error': 'User already exists'}), 409
-        
-        # Send verification SMS
-        if AuthService.send_verification_sms(phone_number):
+
+        existing = VerificationCode.query.filter_by(phone_number=phone_number).first()
+        if existing and not existing.is_expired():
             return jsonify({
-                'message': 'Verification code sent successfully',
-                'phone_number': phone_number
+                'message': 'Verification code already sent, please wait or use existing code',
+                'phone_number': phone_number,
+                'expires_at': existing.expires_at.isoformat() + 'Z',
             }), 200
-        else:
+
+        verification = AuthService.send_verification_sms(phone_number)
+        if not verification:
             return jsonify({'error': 'Failed to send verification code'}), 500
-    
+
+        fresh = VerificationCode.query.filter_by(phone_number=phone_number).first()
+        if not fresh:
+            raise RuntimeError('Verification code was not stored after send')
+
+        logger.info('Verification SMS sent', extra={'phone_number': phone_number, 'code': '***' if fresh.code else ''})
+        return jsonify({
+            'message': 'Verification code sent successfully',
+            'phone_number': phone_number,
+            'expires_at': fresh.expires_at.isoformat() + 'Z',
+        }), 200
     except Exception as e:
+        logger.exception('Failed to send verification SMS')
         return jsonify({'error': str(e)}), 500
 
 @auth_bp.route('/verify-code', methods=['POST'])

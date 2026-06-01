@@ -479,7 +479,7 @@ class ChatBackup(db.Model):
 
 class MediaGallery(db.Model):
     __tablename__ = 'media_gallery'
-    
+
     id = db.Column(db.String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
     user_id = db.Column(db.String(36), db.ForeignKey('users.id'), nullable=False)
     chat_with_id = db.Column(db.String(36), db.ForeignKey('users.id'), nullable=True)
@@ -489,8 +489,9 @@ class MediaGallery(db.Model):
     media_url = db.Column(db.String(500), nullable=False)
     thumbnail_url = db.Column(db.String(500), nullable=True)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
-    
-    user = db.relationship('User')
+
+    user = db.relationship('User', foreign_keys=[user_id])
+    chat_with = db.relationship('User', foreign_keys=[chat_with_id])
     message = db.relationship('Message')
 
 class LiveLocation(db.Model):
