@@ -185,6 +185,8 @@ class User(db.Model):
     verification_attempts = db.Column(db.Integer, default=0)
     qr_code_url = db.Column(db.String(255), nullable=True)
     last_seen = db.Column(db.DateTime, default=datetime.utcnow)
+    is_admin = db.Column(db.Boolean, default=False)
+    is_banned = db.Column(db.Boolean, default=False)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
     updated_at = db.Column(db.DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
     
@@ -206,6 +208,8 @@ class User(db.Model):
             'is_verified': self.is_verified,
             'qr_code_url': self.qr_code_url,
             'last_seen': self.last_seen.isoformat() if self.last_seen else None,
+            'is_admin': self.is_admin,
+            'is_banned': self.is_banned,
             'created_at': self.created_at.isoformat()
         }
 

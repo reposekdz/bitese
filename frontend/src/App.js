@@ -7,6 +7,7 @@ import SignupPage from './pages/SignupPage';
 import ChatPage from './pages/ChatPage';
 import StarredMessages from './pages/StarredMessages';
 import SettingsPage from './pages/SettingsPage';
+import AdminPage from './pages/AdminPage';
 import { Toaster } from 'react-hot-toast';
 import './App.css';
 
@@ -37,10 +38,10 @@ function App() {
 
   if (initializing) {
     return (
-      <div className="flex items-center justify-center h-screen bg-gray-50">
+      <div className="flex items-center justify-center h-screen bg-[#f0f2f5]">
         <div className="text-center">
-          <div className="animate-spin w-16 h-16 border-4 border-green-500 border-t-transparent rounded-full mx-auto mb-4" />
-          <p className="text-gray-600">Loading Bitese...</p>
+          <div className="w-16 h-16 border-4 border-[#25D366] border-t-transparent rounded-full animate-spin mx-auto mb-4" />
+          <p className="text-gray-600 font-medium">Loading Bitese...</p>
         </div>
       </div>
     );
@@ -48,7 +49,13 @@ function App() {
 
   return (
     <>
-      <Toaster position="top-center" />
+      <Toaster
+        position="top-center"
+        toastOptions={{
+          style: { borderRadius: '12px', fontFamily: 'inherit', fontSize: '13px' },
+          success: { iconTheme: { primary: '#25D366', secondary: '#fff' } },
+        }}
+      />
       <Router>
         <Routes>
           <Route
@@ -70,6 +77,10 @@ function App() {
           <Route
             path="/settings"
             element={isAuthenticated ? <SettingsPage /> : <Navigate to="/login" />}
+          />
+          <Route
+            path="/admin"
+            element={isAuthenticated ? <AdminPage /> : <Navigate to="/login" />}
           />
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>

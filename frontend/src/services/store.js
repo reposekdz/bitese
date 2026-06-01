@@ -33,6 +33,10 @@ export const useChatStore = create((set) => ({
   addContact: (contact) =>
     set((state) => ({ contacts: [...state.contacts, contact] })),
   clearMessages: () => set({ messages: [] }),
+  updateMessage: (messageId, updates) =>
+    set((state) => ({
+      messages: state.messages.map(m => m.id === messageId ? { ...m, ...updates } : m),
+    })),
 }));
 
 export const useStatusStore = create((set) => ({

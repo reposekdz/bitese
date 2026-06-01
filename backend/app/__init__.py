@@ -45,6 +45,7 @@ def create_app(config_name='development'):
     from app.routes.upload import upload_bp
     from app.routes.profile import profile_bp
     from app.routes.contacts_validation import contacts_validation_bp
+    from app.routes.admin import admin_bp
     
     app.register_blueprint(auth_bp)
     app.register_blueprint(messages_bp)
@@ -63,6 +64,7 @@ def create_app(config_name='development'):
     app.register_blueprint(upload_bp)
     app.register_blueprint(profile_bp)
     app.register_blueprint(contacts_validation_bp)
+    app.register_blueprint(admin_bp)
     
     # Security headers on every response
     from app.middleware.security import add_security_headers
@@ -380,9 +382,23 @@ def create_app(config_name='development'):
             'user_id': user_id
         }, room=f"group_{group_id}")
     
-    # Create database tables
+    # Create database tables + safe migrations
     with app.app_context():
         db.create_all()
+        # Safe column additions for SQLite (ignore if column already exists)
+        from sqlalchemy import text
+        migrations = [
+            'ALTER TABLE users ADD COLUMN is_admin BOOLEAN DEFAULT 0',
+            'ALTER TABLE users ADD COLUMN is_banned BOOLEAN DEFAULT 0',
+            'ALTER TABLE messages ADD COLUMN is_deleted_sender BOOLEAN DEFAULT 0',
+            'ALTER TABLE messages ADD COLUMN is_deleted_receiver BOOLEAN DEFAULT 0',
+        ]
+        for sql in migrations:
+            try:
+                db.session.execute(text(sql))
+                db.session.commit()
+            except Exception:
+                db.session.rollback()
     
     return app, socketio
 

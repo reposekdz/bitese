@@ -1,3 +1,4 @@
-- [Bitese WebRTC Calls](bitese-webrtc-calls.md) — full signaling in backend __init__.py, frontend hook useWebRTC.js; STUN+TURN configured
-- [Bitese Branding](bitese-branding.md) — app is "Bitese"; WhatsApp icon SVG used in login/signup; no "RO" or "RedOrrange" anywhere
-- [Socket URL](bitese-socket.md) — frontend socket.js connects to http://localhost:8000 (backend port); CRA proxy on port 5000 handles HTTP only
+- [Admin blueprint registration](admin-setup.md) — admin_bp must be registered in __init__.py; first-user admin claim via POST /api/admin/setup
+- [SQLite safe migrations](sqlite-migrations.md) — ALTER TABLE migrations must be wrapped in try/except in create_all() block since SQLite throws on duplicate columns
+- [react-icons/fi missing icons](react-icons-fi.md) — FiMessageCircle does not exist; use FiMessageSquare. FiLock exists. Always check before adding to imports.
+- [Store updateMessage](store-patterns.md) — useChatStore needs updateMessage(id, updates) for ChatWindow edit/delete flows; setMessages with callback also works for bulk updates
