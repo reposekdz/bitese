@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { FiPlus, FiSearch, FiMoreVertical, FiUserPlus, FiUsers, FiQrCode } from 'react-icons/fi';
+import { FiPlus, FiSearch, FiMoreVertical, FiUserPlus, FiUsers, FiGrid } from 'react-icons/fi';
 import { useChatStore } from '../services/store';
 import api from '../services/api';
 import toast from 'react-hot-toast';
@@ -95,7 +95,7 @@ function SideMenu({ socket, onChatSelect, onNewChat }) {
           onClick={() => setShowQRScanner(true)}
           className="flex items-center gap-2 px-4 py-2 bg-purple-500 text-white rounded-full hover:bg-purple-600 whitespace-nowrap text-sm"
         >
-          <FiQrCode size={18} />
+          <FiGrid size={18} />
           <span>Scan QR</span>
         </button>
       </div>
@@ -209,7 +209,7 @@ function SideMenu({ socket, onChatSelect, onNewChat }) {
               }}
               className="w-full text-left px-4 py-3 hover:bg-gray-100 rounded flex items-center gap-3"
             >
-              <FiQrCode size={20} />
+              <FiGrid size={20} />
               <span>Scan QR Code</span>
             </button>
           </div>

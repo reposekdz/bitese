@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { FiX, FiPhone, FiVideo, FiSearch, FiStar, FiVolume2, FiVolumeX, FiTrash2, FiBlock, FiImage, FiFile } from 'react-icons/fi';
+import { FiX, FiPhone, FiVideo, FiSearch, FiStar, FiVolume2, FiVolumeX, FiTrash2, FiSlash, FiImage, FiFile } from 'react-icons/fi';
 import api from '../services/api';
 import toast from 'react-hot-toast';
 import { formatDistanceToNow } from 'date-fns';
@@ -255,7 +255,7 @@ function ContactInfo({ contact, onClose }) {
             onClick={handleBlock}
             className="w-full flex items-center gap-4 p-4 hover:bg-gray-50 border-b text-red-600"
           >
-            <FiBlock size={20} />
+            <FiSlash size={20} />
             <span>{isBlocked ? 'Unblock contact' : 'Block contact'}</span>
           </button>
 

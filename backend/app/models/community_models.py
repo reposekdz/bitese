@@ -1,8 +1,6 @@
-from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
 import uuid
-
-# Add to models.py
+from app.models.models import db
 
 class Community(db.Model):
     __tablename__ = 'communities'

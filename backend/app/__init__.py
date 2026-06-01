@@ -44,6 +44,7 @@ def create_app(config_name='development'):
     from app.routes.qr_contacts import qr_bp, contact_requests_bp
     from app.routes.upload import upload_bp
     from app.routes.profile import profile_bp
+    from app.routes.contacts_validation import contacts_validation_bp
     
     app.register_blueprint(auth_bp)
     app.register_blueprint(messages_bp)
@@ -61,6 +62,7 @@ def create_app(config_name='development'):
     app.register_blueprint(contact_requests_bp)
     app.register_blueprint(upload_bp)
     app.register_blueprint(profile_bp)
+    app.register_blueprint(contacts_validation_bp)
     
     # Health check endpoint
     @app.route('/api/health', methods=['GET'])

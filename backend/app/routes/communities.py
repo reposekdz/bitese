@@ -1,7 +1,7 @@
 from flask import Blueprint, request, jsonify
 from flask_jwt_extended import jwt_required, get_jwt_identity
-from app.models.models import db, User
-from app.models.community_models import Community, CommunityAnnouncement, CommunityGroup, Group
+from app.models.models import db, User, Group
+from app.models.community_models import Community, CommunityAnnouncement, CommunityGroup
 from datetime import datetime
 import secrets
 import string

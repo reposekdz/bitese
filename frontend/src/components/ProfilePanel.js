@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { FiX, FiCamera, FiUser, FiInfo, FiKey, FiHelpCircle, FiLogOut, FiQrCode, FiStar, FiArchive, FiSettings } from 'react-icons/fi';
+import { FiX, FiCamera, FiUser, FiInfo, FiKey, FiHelpCircle, FiLogOut, FiGrid, FiStar, FiArchive, FiSettings } from 'react-icons/fi';
 import { useAuthStore } from '../services/store';
 import { useNavigate } from 'react-router-dom';
 import api from '../services/api';
@@ -184,7 +184,7 @@ function ProfilePanel({ onClose }) {
             onClick={() => setShowQR(true)}
             className="w-full flex items-center gap-4 p-4 hover:bg-gray-50 border-b"
           >
-            <FiQrCode size={24} className="text-gray-600" />
+            <FiGrid size={24} className="text-gray-600" />
             <div className="flex-1 text-left">
               <p className="font-medium">QR Code</p>
               <p className="text-sm text-gray-500">Share your QR code</p>

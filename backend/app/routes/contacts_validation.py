@@ -245,6 +245,36 @@ def lookup_contact():
     except Exception as e:
         return jsonify({'error': str(e)}), 500
 
+@contacts_validation_bp.route('/search-users', methods=['GET'])
+@jwt_required()
+def search_users():
+    """Search users by name, phone number, or email"""
+    try:
+        query = request.args.get('q', '').strip()
+        
+        if not query or len(query) < 2:
+            return jsonify({'error': 'Query must be at least 2 characters'}), 400
+        
+        current_user_id = get_jwt_identity()
+        
+        users = User.query.filter(
+            User.id != current_user_id,
+            db.or_(
+                User.full_name.ilike(f'%{query}%'),
+                User.phone_number.ilike(f'%{query}%'),
+                User.email.ilike(f'%{query}%'),
+            )
+        ).limit(30).all()
+        
+        return jsonify({
+            'users': [u.to_dict() for u in users],
+            'count': len(users)
+        }), 200
+    
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
+
 @contacts_validation_bp.route('/bulk-validate', methods=['POST'])
 @jwt_required()
 def bulk_validate():
